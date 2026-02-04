@@ -1,0 +1,5 @@
+node_modules
+.env
+webfile.exe
+.DS_Store
+main.drawio
