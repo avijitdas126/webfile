@@ -1,18 +1,17 @@
 /*
 Copyright © 2026 NAME HERE <EMAIL ADDRESS>
-
 */
 package cmd
 
 import (
-	"fmt"
-
+	serve "github.com/avijitdas126/webfile/http"
+	"github.com/avijitdas126/webfile/tcp"
 	"github.com/spf13/cobra"
 )
 
 // helloCmd represents the hello command
-var helloCmd = &cobra.Command{
-	Use:   "hello",
+var startCmd = &cobra.Command{
+	Use:   "start",
 	Short: "A brief description of your command",
 	Long: `A longer description that spans multiple lines and likely contains examples
 and usage of using your command. For example:
@@ -21,12 +20,14 @@ Cobra is a CLI library for Go that empowers applications.
 This application is a tool to generate the needed files
 to quickly create a Cobra application.`,
 	Run: func(cmd *cobra.Command, args []string) {
-		fmt.Println("hello called")
+	  tcp.Execute()
+      serve.Run()
+	  
 	},
 }
 
 func init() {
-	rootCmd.AddCommand(helloCmd)
+	rootCmd.AddCommand(startCmd)
 
 	// Here you will define your flags and configuration settings.
 
