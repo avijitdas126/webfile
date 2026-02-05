@@ -1,9 +1,13 @@
 package main
 
 import (
-	"github.com/avijitdas126/webfile/cmd"
+	_"github.com/avijitdas126/webfile/cmd"
+	serve "github.com/avijitdas126/webfile/http"
+	"github.com/avijitdas126/webfile/logs"
 )
 
 func main() {
-	cmd.Execute()
+	logs.Init()
+	//cmd.Execute()
+	serve.Execute()
 }
