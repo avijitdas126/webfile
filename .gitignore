@@ -3,3 +3,4 @@ node_modules
 webfile.exe
 .DS_Store
 main.drawio
+app.log
